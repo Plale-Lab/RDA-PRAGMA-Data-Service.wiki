@@ -8,6 +8,11 @@ This document describes Web Service API design for RDA-PRAGMA Data Identity Serv
 (4) Set metadata Object and set metadata URL
 
 ##Upload data object and related metadata object
+API URL: /DO/upload
+Parameters: String DOname, String DataType (identifier from DTR) 
+Content Type: JSON
+Method: POST
+Example:
 
 ```
 POST /DO/upload HTTP/1.0 
@@ -34,4 +39,39 @@ Date: Sat, 12 Mar 2016 05:39:28 +0000GMT
 Content-Type: application/json 
 Connection: close  
 {"ok": true, "id": "some_doc_id", "rev": "some_revision_id"}
+```
+
+##Data object Register with PID and related PID metadata profile
+
+API URL: /DO/register
+Parameters: Java Object (Pojo) InformationType (PID attribute set)
+Content Type: JSON
+Method: POST
+Example:
+
+```
+POST /DO/register HTTP/1.0 
+Content-Length: 245 
+Content-Type: application/json  
+{
+    “landingpageAddr”:”http://localhost:9002/landingpage.html?ID=&revID=”，
+    “creationDate”:”20160301T12:00:00-04:00“,
+    “checksum”: “some_checksum”,
+    “metadataURL”:” http://localhost:9002/metaObject.html?
+ID=161efd69894994fe4722a92369005b16&revid=4-
+1d96681e08a30e9b160cd8f66951fd3d”,
+    “predecessorID”:” 11723/7628592a-36af-4748-90fc-e406e65e7a30”,
+    “successorID”:” 11723/bd8be39c-59de-4021-9893-ad964460d215”
+}
+```
+
+Example response:
+
+```
+HTTP/1.1 201 Created 
+Etag: "946B7D1C" 
+Date: Sun, 13 Mar 2016 02:12:28 +0000GMT 
+Content-Type: application/json 
+Connection: close  
+{"success": true, "message": "some_pid”}
 ```
