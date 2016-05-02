@@ -9,9 +9,13 @@ This document describes Web Service API design for RDA-PRAGMA Data Identity Serv
 
 ##Upload data object and related metadata object
 API URL: /DO/upload
+
 Parameters: String DOname, String DataType (identifier from DTR) 
+
 Content Type: JSON
+
 Method: POST
+
 Example:
 
 ```
@@ -44,9 +48,13 @@ Connection: close
 ##Data object Register with PID and related PID metadata profile
 
 API URL: /DO/register
+
 Parameters: Java Object (Pojo) InformationType (PID attribute set)
+
 Content Type: JSON
+
 Method: POST
+
 Example:
 
 ```
