@@ -9,6 +9,7 @@ This document describes Web Service API design for RDA-PRAGMA Data Identity Serv
 
 ##Upload data object and related metadata object
 
+```
 POST /DO/upload HTTP/1.0 
 Content-Length: 245 
 Content-Type: application/json  
@@ -22,14 +23,15 @@ Content-Type: application/json
    "downloadingURL": "some_downloading_URL",
    "DOname": "LM Projection Bironella gracilis-PC-170"
 }
+```
 
 Example Response:
 
+```
 HTTP/1.1 201 Created 
 Etag: "946B7D1C" 
 Date: Sat, 12 Mar 2016 05:39:28 +0000GMT 
 Content-Type: application/json 
 Connection: close  
-
 {"ok": true, "id": "some_doc_id", "rev": "some_revision_id"}
-
+```
