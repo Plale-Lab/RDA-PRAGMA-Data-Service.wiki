@@ -21,3 +21,14 @@ http://rocks-53.sdsc.edu:8079/testGUI/irri-search.html?DataTypePID=20.5000.343/1
 The PRAGMA Rice Genomics prototype accesses the RPID Testbed for PID resolution services. RPID is funded by the US National Science Foundation under Grant No. 1659310. RPID project details can be accessed by the link below.
 
 https://rpidproject.github.io/rpid/
+
+### PID Kernel Information type definition records
+
+| Type Record Name | Content Format | Mandatory? | Description | Record Tag |
+| :--------------- | :------------- |:-----------| :-----------| :----------|
+| creationDate | ISO Date | YES | Specify creation date and time of DO;Use ISO-8601 format, e.g. YYYY-MM-DD HH:MM:SS | PID KI Type |
+| digitalObjectLocation | URL| YES| Pointer to the content object location (pointer to DO’s landing page URL) | PID KI Type |
+| metadataLocation | URL | YES| Pointer to the DO’s metadata object | PID KI Type |
+| checksum | STRING | YES | MD5 Checksum of DO| PID KI Type |
+| predecessor | IDENTIFIER | NO | List of DO's predecessor PIDs to describe linkage between DOs | PID KI Type |
+| successor | IDENTIFIER | NO | List of DO's successor PIDs to describe linkage between DOs | PID KI Type |
