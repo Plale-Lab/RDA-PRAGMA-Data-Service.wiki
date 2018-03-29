@@ -47,7 +47,7 @@ This prototype builds a framework of a repository and persistent identification 
 
 ### Acknowledgements
 
-We thank members of PID Kernel Information WG for discussions about PID KI usage and principles; We thank RPID Testbed at IU to provide Handle/DTR services for our experiments.\
+We thank members of PID Kernel Information WG for discussions about PID KI usage and principles; We thank RPID Testbed at IU to provide Handle/DTR services for our experiments.
 
 ### References
 
