@@ -32,3 +32,5 @@ https://rpidproject.github.io/rpid/
 | checksum | STRING | YES | MD5 Checksum of DO| PID KI Type |
 | predecessor | IDENTIFIER | NO | List of DO's predecessor PIDs to describe linkage between DOs | PID KI Type |
 | successor | IDENTIFIER | NO | List of DO's successor PIDs to describe linkage between DOs | PID KI Type |
+
+This prototype builds a framework of a repository and persistent identification services for long-term access and discoverability of heterogeneous data objects across scientific domains. The PID Kernel Information, which is a concept brought by RDA PID KI Working Group and Data Type Registry(DTR) together improve sharing and interoperability of scientific DOs by embedding agreed upon minimum metadata in Persistent Identifiers (PID). Such functionality enables easier harvest of data objects from applications and assign PIDs for persistent access, which provides reusable and reproducible features to scientific outcomes. We propose a PID KI type of Galaxy Tassel 5 DOs as listed in table and develop a smart client to enable automatic PID KI capture during Galaxy workflow runtime.
