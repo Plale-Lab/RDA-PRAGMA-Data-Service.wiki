@@ -1,6 +1,6 @@
 This document describes the current state of PRAGMA Rice Genomics Prototype and its access points. Find the current prototype is shown below.
 
-<img src="https://github.com/Data-to-Insight-Center/RDA-PRAGMA-Data-Service/blob/master/docs/New-PRAGMA-RG-Prototype.png" width="80%" height="80%" />
+<img src="https://github.com/Data-to-Insight-Center/RDA-PRAGMA-Data-Service/blob/master/docs/PRAGMA-RG-Prototype.png"  />
  
 Both the Data Identity GUI and Galaxy Workflow Server run in a PRAGMA VM located at SDSC, California. All the users of this prototype enter through this single VM to carry out the analysis. IU, AIST, and SDSC cooperatively have been responsible for the ongoing availability of this VM. The results of analysis for all users is sent to a public repository (MongoDB database) living at AIST, Japan. In the next step, through continuous collaboration with the International Rice Research Institute (IRRI) and Advanced Science and Technology Institute (ASTI), Philippines, we will further deploy data service and Galaxy instance on ASTI computing resources.
 
